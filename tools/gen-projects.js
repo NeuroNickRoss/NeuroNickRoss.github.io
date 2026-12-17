@@ -53,7 +53,7 @@ function page(project, files) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${title} | Nick Ross</title>
-  <meta name="description" content="Photos of the custom shoes project ${title}, in the order they were made.">
+  <meta name="description" content="Photos of the custom shoes project ${title}.">
   <meta property="og:title" content="${title} | Nick Ross">
   <meta property="og:description" content="How the custom shoes ${title} were made, in photos.">
   <meta property="og:type" content="website">
