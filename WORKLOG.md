@@ -3,7 +3,7 @@
 ## 2026-12-17
 
 ### What was done
-- Added five shoe cards to `projects.html`, newest first: Florida Frost (Brooks), Moms Butterfly Kicks, A$ Jordan 12 Restore, BabyGator, Miami Vibes.
+- Added five shoe cards to `projects.html`, newest first: Florida Frost, Butterfly Kicks, Jordan 12 Restoration, Baby Gator, Miami Vibes (titles as renamed on GitHub; the folder names were slightly different).
 - Added one resized cover photo per project in `img/` (1200px wide JPEGs, 150 KB to 680 KB each).
 - Removed the "coming soon" placeholder line. Kept the commented-out card template.
 - Gave each project its own page (`florida-frost.html`, `moms-butterfly-kicks.html`, `jordan-12-restore.html`, `baby-gator.html`, `miami-vibes.html`) showing every photo grouped by date: 181 photos in total (30, 30, 67, 15, 39). The cards on `projects.html` now link to them.
@@ -19,7 +19,6 @@
 - Cover photos were my picks from contact sheets. You said to use them for now.
 
 ### Open questions or decisions for you
-- The Florida Frost folder says "Brooks" but the shoes look like Nike Dunk Lows. Should the title say Brooks?
 - The Jordan 12 cover crops the top shoe slightly. A different photo (`20241212_145853.jpg`) is another option.
 - BabyGator's source photo was portrait; the card crops it to a landscape box.
 - No automated tests exist for this static site; the only check was looking at the page.

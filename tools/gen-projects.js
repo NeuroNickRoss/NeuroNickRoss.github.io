@@ -5,10 +5,10 @@ const fs = require("fs");
 
 // Newest first, the same order as the cards on projects.html.
 const projects = [
-  { slug: "florida-frost", title: "Florida Frost (Brooks)" },
-  { slug: "moms-butterfly-kicks", title: "Moms Butterfly Kicks" },
-  { slug: "jordan-12-restore", title: "A$ Jordan 12 Restore" },
-  { slug: "baby-gator", title: "BabyGator" },
+  { slug: "florida-frost", title: "Florida Frost" },
+  { slug: "moms-butterfly-kicks", title: "Butterfly Kicks" },
+  { slug: "jordan-12-restore", title: "Jordan 12 Restoration" },
+  { slug: "baby-gator", title: "Baby Gator" },
   { slug: "miami-vibes", title: "Miami Vibes" },
 ];
 
