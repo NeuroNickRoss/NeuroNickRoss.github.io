@@ -21,5 +21,11 @@ Then open http://127.0.0.1:8123/projects.html
 There are no automated tests. Check changes by opening each page and looking at it.
 
 ## Adding a project to the Projects page
-1. Resize the photo to about 1200px wide and save it in `img/` (for example with `ffmpeg -i in.jpg -vf "scale='min(1200,iw)':-2" -q:v 4 img/name.jpg`).
-2. Copy the commented-out card template in `projects.html`, fill it in, and put newest projects first.
+Each project has a card on `projects.html` and its own page (for example `florida-frost.html`) showing all its photos by date.
+1. Pick a short lowercase name for the project, the "slug" (for example `florida-frost`).
+2. Resize the project's photos (needs `ffmpeg`): `sh tools/resize-photos.sh <slug> "<photo folder>"`. This fills `img/<slug>/` with full-size and thumbnail copies.
+3. Save one cover photo as `img/<slug>.jpg` (about 1200px wide).
+4. Add the project to the list at the top of `tools/gen-projects.js`, then run `node tools/gen-projects.js` to write `<slug>.html`.
+5. Copy a card in `projects.html`, point it at `<slug>.html` and the cover photo, and put newest projects first.
+
+Videos are not hosted here (GitHub Pages limits files to 100 MB). Upload them to YouTube and embed them, as `alex.html` does.

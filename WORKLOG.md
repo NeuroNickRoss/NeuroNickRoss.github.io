@@ -6,11 +6,16 @@
 - Added five shoe cards to `projects.html`, newest first: Florida Frost (Brooks), Moms Butterfly Kicks, A$ Jordan 12 Restore, BabyGator, Miami Vibes.
 - Added one resized cover photo per project in `img/` (1200px wide JPEGs, 150 KB to 680 KB each).
 - Removed the "coming soon" placeholder line. Kept the commented-out card template.
+- Gave each project its own page (`florida-frost.html`, `moms-butterfly-kicks.html`, `jordan-12-restore.html`, `baby-gator.html`, `miami-vibes.html`) showing every photo grouped by date: 181 photos in total (30, 30, 67, 15, 39). The cards on `projects.html` now link to them.
+- Each photo has a 480px thumbnail and a 1200px full copy under `img/<slug>/` (`img/` is about 44 MB). Clicking a thumbnail opens the full photo.
+- Added `tools/resize-photos.sh` (resizes a folder of photos) and `tools/gen-projects.js` (writes the project pages from the photos in `img/<slug>/`).
+- Jordan 12 photos came from the `2024*.jpg` files in `H:\My Drive\Alex` (67 photos). The Drive folder also holds unrelated Alex files, which I left out.
 - Created `README.md`, `TASKS.md`, and this log (none existed).
 - Checked the page in Chrome through a local server: all five cards and images load, in the right order, dark theme only (light theme not checked).
 
 ### What is unfinished
-- Cards have a title only. No description, year, or materials yet.
+- Cards and project pages have titles and dates only. No descriptions, captions, or materials yet.
+- No videos. They are many gigabytes (some 6 GB), over GitHub's 100 MB file limit. You chose to skip them for now.
 - Cover photos were my picks from contact sheets. You said to use them for now.
 
 ### Open questions or decisions for you
@@ -24,4 +29,6 @@
 - A contact sheet is many thumbnails tiled into one picture (`ffmpeg -vf tile=8x5`). It let me review about 115 photos in a few images.
 - `python -m http.server` serves a folder over http, which Chrome needs because it will not open `file://` pages here.
 - `loading="lazy"` on images makes the browser load them only when scrolled near, which keeps the page fast.
+- `tools/gen-projects.js` is a small page generator: it lists the photos in a folder, reads the date from each file name, and fills in an HTML template. Re-running it rewrites the project pages, so edit the script, not the generated pages.
+- A thumbnail plus a full-size copy of each photo keeps the grid fast: the page loads small files and only fetches the big one on click.
 - The phone-synced folder (`CrossDevice`) was very slow to read because files come over the link on demand. The Google Drive copy was fast.
