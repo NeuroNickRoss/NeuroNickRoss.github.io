@@ -1,5 +1,21 @@
 # Work log
 
+## 2026-12-17 (deleted photos)
+
+### What was done
+- Pulled the photo deletions made on GitHub (16 files: 8 photos and their thumbnails).
+- Ran `node tools/gen-projects.js`, which removed those 8 figures: Florida Frost 30 -> 26 photos, Miami Vibes 39 -> 35. The other three project pages only picked up the new meta description text already in the generator.
+- Added `tools/check-images.js`. It passed on the new pages, and failed as expected on the old Florida Frost page.
+
+### What is unfinished
+- Pages were not checked by eye in a browser.
+
+### Open questions or decisions for you
+- Deleted photos remain in the git history of this repo, so they can still be retrieved.
+
+### What you can learn
+- `git pull --ff-only` brings in remote commits only if no merge is needed, so it cannot create a surprise merge.
+
 ## 2026-12-17
 
 ### What was done

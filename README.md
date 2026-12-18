@@ -18,7 +18,14 @@ Chrome only opens http addresses, so serve the folder locally:
 Then open http://127.0.0.1:8123/projects.html
 
 ## Tests
-There are no automated tests. Check changes by opening each page and looking at it.
+Check that no page points to a missing photo and every photo has a thumbnail:
+
+    node tools/check-images.js
+
+Also open each changed page and look at it.
+
+## Removing a project photo
+Delete both `img/<slug>/<photo>` and `img/<slug>/thumb/<photo>`, then run `node tools/gen-projects.js` and the check above. Otherwise the project page shows a broken image.
 
 ## Adding a project to the Projects page
 Each project has a card on `projects.html` and its own page (for example `florida-frost.html`) showing all its photos by date.

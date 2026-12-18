@@ -7,5 +7,6 @@
 ## In progress
 
 ## Done
+- [2026-12-17] Remove deleted photos from the Florida Frost and Miami Vibes pages
 - [2026-12-17] Add a cover image and title card for each custom shoe project on the Projects page
 - [2026-12-17] Give each shoe project its own page with all photos grouped by date
